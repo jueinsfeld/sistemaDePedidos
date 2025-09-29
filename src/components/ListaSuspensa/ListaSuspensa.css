@@ -1,0 +1,31 @@
+.lista-suspensa{
+    margin: 24px 0;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.lista-suspensa label{
+    display: block;
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+.lista-suspensa select{
+    background-color: #FFF5D9;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.6);
+    width: 65%;
+    border-color:#DB6EBF ;
+    font-size: 24px;
+    /* padding: 24px; */
+    box-sizing: border-box;
+}
+
+.linha-produto {
+    display: flex;
+    gap: 20px; /* Adiciona um espaço entre os campos */
+}
+
+.linha-produto > * {
+    flex: 1; /* Faz com que cada campo ocupe o mesmo espaço na linha */
+}
